@@ -3,20 +3,27 @@
 ## About Me
 - Computer Science Student
 - Interested in Cloud Computing and AI
-- Learning AWS, Python, Git, and DevOps
+- Learning AWS, Python, Git, Linux, and DevOps
 
-## Current Goals
+## Currently Learning
 - AWS Cloud Practitioner
-- Build Cloud Projects
-- Learn Kubernetes
+- Python Automation
+- Git & GitHub
+- Linux Fundamentals
 
 ## Technologies
 - Python
 - Git
-- AWS
 - Linux
+- AWS (Learning)
 
-## Projects
+## Goals for 2026
+- Build Cloud Projects
+- Earn AWS Certification
+- Secure a Cloud/AI Internship
+- Strengthen Problem Solving Skills
+
+## Repositories
 - GitLearning
 - PythonPractice
 <!--
